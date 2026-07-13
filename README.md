@@ -14,19 +14,49 @@ Java Full Stack Developer with over 6 years of experience designing, developing,
 
 ## 🛠️ Technical Skills
 
-![Java](https://img.shields.io/badge/Code-Java-orange?style=flat&logo=java)
-![Spring Boot](https://img.shields.io/badge/Framework-Spring%20Boot-green?style=flat&logo=springboot)
-![React](https://img.shields.io/badge/Frontend-React-blue?style=flat&logo=react)
-![Angular](https://img.shields.io/badge/Frontend-Angular-red?style=flat&logo=angular)
-![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-lightblue?style=flat&logo=postgresql)
-![MySQL](https://img.shields.io/badge/Database-MySQL-blue?style=flat&logo=mysql)
-![Docker](https://img.shields.io/badge/DevOps-Docker-blue?style=flat&logo=docker)
-![Kubernetes](https://img.shields.io/badge/DevOps-Kubernetes-blue?style=flat&logo=kubernetes)
-![AWS](https://img.shields.io/badge/Cloud-AWS-yellow?style=flat&logo=amazonaws)
-![Azure](https://img.shields.io/badge/Cloud-Azure-lightblue?style=flat&logo=microsoftazure)
-![Jenkins](https://img.shields.io/badge/CI/CD-Jenkins-red?style=flat&logo=jenkins)
-![Prometheus](https://img.shields.io/badge/Monitoring-Prometheus-orange?style=flat&logo=prometheus)
-![ELK Stack](https://img.shields.io/badge/Monitoring-ELK%20Stack-darkgreen?style=flat&logo=elasticstack)
+![Java](https://img.shields.io/badge/Code-Java-orange?logo=java)
+![Spring Boot](https://img.shields.io/badge/Framework-Spring%20Boot-green?logo=springboot)
+![Spring MVC](https://img.shields.io/badge/Framework-Spring%20MVC-darkgreen?logo=spring)
+![Hibernate](https://img.shields.io/badge/ORM-Hibernate-lightgrey?logo=hibernate)
+![JPA](https://img.shields.io/badge/ORM-JPA-blue)
+
+![JavaScript](https://img.shields.io/badge/Code-JavaScript-yellow?logo=javascript)
+![TypeScript](https://img.shields.io/badge/Code-TypeScript-blue?logo=typescript)
+![React](https://img.shields.io/badge/Frontend-React-blue?logo=react)
+![Angular](https://img.shields.io/badge/Frontend-Angular-red?logo=angular)
+![Bootstrap](https://img.shields.io/badge/UI-Bootstrap-purple?logo=bootstrap)
+![Tailwind CSS](https://img.shields.io/badge/UI-TailwindCSS-lightblue?logo=tailwindcss)
+
+![Python](https://img.shields.io/badge/Code-Python-blue?logo=python)
+![C++](https://img.shields.io/badge/Code-C++-blue?logo=cplusplus)
+
+![Oracle](https://img.shields.io/badge/Database-Oracle-red?logo=oracle)
+![MySQL](https://img.shields.io/badge/Database-MySQL-blue?logo=mysql)
+![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-lightblue?logo=postgresql)
+![SQL Server](https://img.shields.io/badge/Database-SQL%20Server-grey?logo=microsoftsqlserver)
+
+![AWS](https://img.shields.io/badge/Cloud-AWS-yellow?logo=amazonaws)
+![Azure](https://img.shields.io/badge/Cloud-Azure-lightblue?logo=microsoftazure)
+![Docker](https://img.shields.io/badge/DevOps-Docker-blue?logo=docker)
+![Kubernetes](https://img.shields.io/badge/DevOps-Kubernetes-blue?logo=kubernetes)
+![Jenkins](https://img.shields.io/badge/CI/CD-Jenkins-red?logo=jenkins)
+![GitHub Actions](https://img.shields.io/badge/CI/CD-GitHub%20Actions-lightgrey?logo=githubactions)
+![Maven](https://img.shields.io/badge/Build-Maven-orange?logo=apachemaven)
+
+![JUnit](https://img.shields.io/badge/Test-JUnit-green?logo=junit5)
+![Mockito](https://img.shields.io/badge/Test-Mockito-blue)
+![Postman](https://img.shields.io/badge/API-Postman-orange?logo=postman)
+
+![Prometheus](https://img.shields.io/badge/Monitoring-Prometheus-orange?logo=prometheus)
+![ELK Stack](https://img.shields.io/badge/Monitoring-ELK%20Stack-darkgreen?logo=elasticstack)
+
+![JWT](https://img.shields.io/badge/Security-JWT-orange)
+![OAuth2](https://img.shields.io/badge/Security-OAuth2-blue)
+![RBAC](https://img.shields.io/badge/Security-RBAC-green)
+
+![DL4J](https://img.shields.io/badge/AI-DL4J-orange)
+![GitHub Copilot](https://img.shields.io/badge/AI-GitHub%20Copilot-lightblue?logo=github)
+
 
 ---
 
